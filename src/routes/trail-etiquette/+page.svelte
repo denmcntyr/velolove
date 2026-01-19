@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import Hero from '$lib/components/Hero.svelte';
 
 	const rules = [
@@ -203,13 +204,13 @@
 		</p>
 		<div class="flex flex-wrap justify-center gap-4">
 			<a
-				href="/trail-advocacy"
+				href="{base}/trail-advocacy"
 				class="inline-flex items-center px-6 py-3 bg-velolove-secondary text-white rounded-lg font-semibold hover:bg-velolove-secondary/90 transition-colors"
 			>
 				Join Our Advocacy Efforts
 			</a>
 			<a
-				href="/trail-maps"
+				href="{base}/trail-maps"
 				class="inline-flex items-center px-6 py-3 border-2 border-velolove-primary text-velolove-primary rounded-lg font-semibold hover:bg-velolove-primary hover:text-white transition-colors"
 			>
 				Find Trails to Ride

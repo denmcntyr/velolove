@@ -1,37 +1,39 @@
 <script lang="ts">
+	import { base } from '$app/paths';
+
 	let mobileMenuOpen = $state(false);
 	let activeDropdown = $state<string | null>(null);
 
 	const navItems = [
 		{
 			label: 'About',
-			href: '/about',
+			href: `${base}/about`,
 			dropdown: null
 		},
 		{
 			label: 'Teams',
 			href: '#',
 			dropdown: [
-				{ label: 'Youth Team (K-7th)', href: '/youth-team' },
-				{ label: 'Elite Team (8-12th)', href: '/elite-team' }
+				{ label: 'Youth Team (K-7th)', href: `${base}/youth-team` },
+				{ label: 'Elite Team (8-12th)', href: `${base}/elite-team` }
 			]
 		},
 		{
 			label: 'Trail Advocacy',
-			href: '/trail-advocacy',
+			href: `${base}/trail-advocacy`,
 			dropdown: null
 		},
 		{
 			label: 'Resources',
-			href: '/resources',
+			href: `${base}/resources`,
 			dropdown: [
-				{ label: 'Trail Maps', href: '/trail-maps' },
-				{ label: 'Trail Etiquette', href: '/trail-etiquette' }
+				{ label: 'Trail Maps', href: `${base}/trail-maps` },
+				{ label: 'Trail Etiquette', href: `${base}/trail-etiquette` }
 			]
 		},
 		{
 			label: 'Sponsors',
-			href: '/sponsors',
+			href: `${base}/sponsors`,
 			dropdown: null
 		}
 	];
@@ -51,7 +53,7 @@
 	<nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 		<div class="flex justify-between items-center h-16">
 			<!-- Logo -->
-			<a href="/" class="flex items-center space-x-3">
+			<a href="{base}/" class="flex items-center space-x-3">
 				<div class="w-10 h-10 bg-velolove-accent rounded-full flex items-center justify-center">
 					<span class="text-xl font-bold">VL</span>
 				</div>

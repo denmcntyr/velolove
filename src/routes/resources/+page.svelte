@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import Hero from '$lib/components/Hero.svelte';
 
 	const resourceCategories = [
@@ -6,8 +7,8 @@
 			title: 'Trail Information',
 			description: 'Find the best trails in our area and learn how to ride them responsibly.',
 			links: [
-				{ label: 'Local Trail Maps', href: '/trail-maps', internal: true },
-				{ label: 'Trail Etiquette Guide', href: '/trail-etiquette', internal: true }
+				{ label: 'Local Trail Maps', href: `${base}/trail-maps`, internal: true },
+				{ label: 'Trail Etiquette Guide', href: `${base}/trail-etiquette`, internal: true }
 			],
 			icon: 'map'
 		},
@@ -170,19 +171,19 @@
 		</h2>
 		<div class="flex flex-wrap justify-center gap-4">
 			<a
-				href="/trail-maps"
+				href="{base}/trail-maps"
 				class="inline-flex items-center px-6 py-3 bg-white text-velolove-primary rounded-lg font-semibold hover:bg-white/90 transition-colors"
 			>
 				Trail Maps
 			</a>
 			<a
-				href="/trail-etiquette"
+				href="{base}/trail-etiquette"
 				class="inline-flex items-center px-6 py-3 bg-velolove-accent text-white rounded-lg font-semibold hover:bg-velolove-accent/90 transition-colors"
 			>
 				Trail Etiquette
 			</a>
 			<a
-				href="/youth-team"
+				href="{base}/youth-team"
 				class="inline-flex items-center px-6 py-3 border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-velolove-primary transition-colors"
 			>
 				Team Info

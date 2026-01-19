@@ -1,16 +1,18 @@
 <script lang="ts">
+	import { base } from '$app/paths';
+
 	const quickLinks = [
-		{ label: 'About Us', href: '/about' },
-		{ label: 'Youth Team', href: '/youth-team' },
-		{ label: 'Elite Team', href: '/elite-team' },
-		{ label: 'Trail Advocacy', href: '/trail-advocacy' },
-		{ label: 'Resources', href: '/resources' },
-		{ label: 'Sponsors', href: '/sponsors' }
+		{ label: 'About Us', href: `${base}/about` },
+		{ label: 'Youth Team', href: `${base}/youth-team` },
+		{ label: 'Elite Team', href: `${base}/elite-team` },
+		{ label: 'Trail Advocacy', href: `${base}/trail-advocacy` },
+		{ label: 'Resources', href: `${base}/resources` },
+		{ label: 'Sponsors', href: `${base}/sponsors` }
 	];
 
 	const resourceLinks = [
-		{ label: 'Trail Maps', href: '/trail-maps' },
-		{ label: 'Trail Etiquette', href: '/trail-etiquette' }
+		{ label: 'Trail Maps', href: `${base}/trail-maps` },
+		{ label: 'Trail Etiquette', href: `${base}/trail-etiquette` }
 	];
 
 	const currentYear = new Date().getFullYear();

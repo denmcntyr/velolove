@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import Hero from '$lib/components/Hero.svelte';
 	import SponsorGrid from '$lib/components/SponsorGrid.svelte';
 	import InstagramFeed from '$lib/components/InstagramFeed.svelte';
@@ -8,21 +9,21 @@
 			title: 'Youth Team',
 			grades: 'K-7th Grade',
 			description: 'Building foundational skills and a love for cycling in a fun, supportive environment.',
-			href: '/youth-team',
+			href: `${base}/youth-team`,
 			icon: 'star'
 		},
 		{
 			title: 'Elite Team',
 			grades: '8-12th Grade',
 			description: 'Advanced training and competitive racing for dedicated young cyclists.',
-			href: '/elite-team',
+			href: `${base}/elite-team`,
 			icon: 'trophy'
 		},
 		{
 			title: 'Trail Advocacy',
 			grades: 'All Ages',
 			description: 'Giving back to our trails through stewardship, maintenance, and community building.',
-			href: '/trail-advocacy',
+			href: `${base}/trail-advocacy`,
 			icon: 'tree'
 		}
 	];
@@ -62,13 +63,13 @@
 		</p>
 		<div class="mt-8 flex flex-wrap justify-center gap-4">
 			<a
-				href="/about"
+				href="{base}/about"
 				class="inline-flex items-center px-6 py-3 bg-velolove-primary text-white rounded-lg font-semibold hover:bg-velolove-primary/90 transition-colors"
 			>
 				Learn More About Us
 			</a>
 			<a
-				href="/youth-team"
+				href="{base}/youth-team"
 				class="inline-flex items-center px-6 py-3 border-2 border-velolove-primary text-velolove-primary rounded-lg font-semibold hover:bg-velolove-primary hover:text-white transition-colors"
 			>
 				Join a Team
@@ -185,13 +186,13 @@
 		</p>
 		<div class="flex flex-wrap justify-center gap-4">
 			<a
-				href="/youth-team"
+				href="{base}/youth-team"
 				class="inline-flex items-center px-6 py-3 bg-velolove-accent text-white rounded-lg font-semibold hover:bg-velolove-accent/90 transition-colors"
 			>
 				Youth Team Info
 			</a>
 			<a
-				href="/elite-team"
+				href="{base}/elite-team"
 				class="inline-flex items-center px-6 py-3 bg-white text-velolove-primary rounded-lg font-semibold hover:bg-white/90 transition-colors"
 			>
 				Elite Team Info

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import Hero from '$lib/components/Hero.svelte';
 
 	const teamMembers = [
@@ -148,13 +149,13 @@
 		</p>
 		<div class="flex flex-wrap justify-center gap-4">
 			<a
-				href="/youth-team"
+				href="{base}/youth-team"
 				class="inline-flex items-center px-6 py-3 bg-velolove-accent text-white rounded-lg font-semibold hover:bg-velolove-accent/90 transition-colors"
 			>
 				View Our Programs
 			</a>
 			<a
-				href="/sponsors"
+				href="{base}/sponsors"
 				class="inline-flex items-center px-6 py-3 bg-white text-velolove-secondary rounded-lg font-semibold hover:bg-white/90 transition-colors"
 			>
 				Become a Sponsor

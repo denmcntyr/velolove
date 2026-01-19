@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import Hero from '$lib/components/Hero.svelte';
 	import CalendarEmbed from '$lib/components/CalendarEmbed.svelte';
 
@@ -169,7 +170,7 @@
 				Sign Up to Volunteer
 			</a>
 			<a
-				href="/trail-etiquette"
+				href="{base}/trail-etiquette"
 				class="inline-flex items-center px-6 py-3 bg-white text-velolove-secondary rounded-lg font-semibold hover:bg-white/90 transition-colors"
 			>
 				Trail Etiquette Guide

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import Hero from '$lib/components/Hero.svelte';
 
 	const trails = [
@@ -158,7 +159,7 @@
 		</div>
 		<div class="text-center mt-8">
 			<a
-				href="/trail-etiquette"
+				href="{base}/trail-etiquette"
 				class="inline-flex items-center px-6 py-3 bg-velolove-accent text-white rounded-lg font-semibold hover:bg-velolove-accent/90 transition-colors"
 			>
 				Full Trail Etiquette Guide

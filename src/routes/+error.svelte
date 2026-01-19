@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/stores';
+	import { base } from '$app/paths';
 </script>
 
 <svelte:head>
@@ -32,7 +33,7 @@
 		</p>
 		<div class="flex flex-wrap justify-center gap-4">
 			<a
-				href="/"
+				href="{base}/"
 				class="inline-flex items-center px-6 py-3 bg-velolove-primary text-white rounded-lg font-semibold hover:bg-velolove-primary/90 transition-colors"
 			>
 				<svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -41,7 +42,7 @@
 				Back to Home
 			</a>
 			<a
-				href="/resources"
+				href="{base}/resources"
 				class="inline-flex items-center px-6 py-3 border-2 border-velolove-primary text-velolove-primary rounded-lg font-semibold hover:bg-velolove-primary hover:text-white transition-colors"
 			>
 				View Resources
